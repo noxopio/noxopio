@@ -12,6 +12,10 @@ Soy un **Diseñador y Desarrollador de Sitios web ** con un enfoque en pequeños
   - Desarrollé el sitio web para la Asociación de Recicladores Aprovechando el Planeta.
   - Implementé tecnologías y herramientas web para mejorar la visibilidad y funcionalidad del sitio.
   - Colaboré con el equipo para diseñar una interfaz amigable y atractiva.
+- **Proyecto Destacado**: [philosophie](https://philosophie.vercel.app/)
+  - Desarrollé el sitio web que hace una comparacion de corrientes filosoficas orientales y occidetales
+  - Implementé next para aprovechar el enrutado  y desplegar  rapido en vercel.
+
 
 
 ## Habilidades
