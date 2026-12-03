@@ -1,58 +1,80 @@
 ![nox](https://user-images.githubusercontent.com/106223828/222496961-80e30a9c-ec5c-4f1d-a306-3f4c41e4ddf2.svg)
 
-# Perfil
+![nox](https://user-images.githubusercontent.com/106223828/222496961-80e30a9c-ec5c-4f1d-a306-3f4c41e4ddf2.svg)
 
-Soy un **Diseñador y Desarrollador de Sitios web ** con un enfoque en pequeños negocios. Tengo experiencia en **Git, HTML, CSS, JavaScript y Sass**. Además, cuento con habilidades en **Figma** para el diseño de interfaces web.
+# Nox
 
-## Experiencia
+**Frontend Developer · Microfrontends · Automation**
 
-### Desarrollo Web Freelance
+Construyo experiencias web escalables y accesibles. Me interesa la arquitectura frontend, la automatización de flujos de desarrollo y las herramientas que hacen más eficiente el trabajo de ingeniería.
 
-- **Proyecto Destacado**: [ARAPLA.COM](http://arapla.com/)
-  - Desarrollé el sitio web para la Asociación de Recicladores Aprovechando el Planeta.
-  - Implementé tecnologías y herramientas web para mejorar la visibilidad y funcionalidad del sitio.
-  - Colaboré con el equipo para diseñar una interfaz amigable y atractiva.
-- **Proyecto Destacado**: [philosophie](https://philosophie.vercel.app/)
-  - Desarrollé el sitio web que hace una comparacion de corrientes filosoficas orientales y occidetales
-  - Implementé next para aprovechar el enrutado  y desplegar  rapido en vercel.
+Actualmente explorando cloud e inteligencia artificial aplicada al desarrollo de software.
 
+---
 
+### ⌘ Stack
 
-## Habilidades
+`JavaScript` · `TypeScript` · `Angular` · `React` · `Next.js` · `Vue`
 
-- HTML
-- CSS
-- Sass
-- JavaScript
-- Git
-- Figma
-- Excel
+`HTML` · `CSS` · `Sass` · `PrimeNG`
 
-## Educación
+`Single-SPA` · `Module Federation` · `Jest`
 
-- Desarrollo web en Platzi, 2022.
-- Diplomado en Desarollo de aplicaciones moviles. 2023
-- Excel intermedio.
+`Git` · `Bash` · `Node.js` · `AWS` · `Azure AI`
 
-## Información de Contacto
+---
 
-- 📫 Correo electrónico: [frans.aguire88@gmail.com](mailto:frans.aguire88@gmail.com)
+### ⟡ Selected work
 
--  Twitter: [@noxopio](https://twitter.com/noxopio)
+**01 / Manager Scripts**
 
+[github.com/noxopio/manager_scripts](https://github.com/noxopio/manager_scripts)
 
+Gestor de repositorios y microfrontends que desarrollé para centralizar y automatizar flujos de trabajo sobre múltiples proyectos.
 
-<!--
-**noxopio/noxopio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Una herramienta CLI en Bash (`mfs`) que evoluciona hacia una solución de gestión con panel web local opcional.
 
-Here are some ideas to get you started:
+- Orquestación de repositorios: clone, pull e instalación de dependencias.
+- Operaciones Git centralizadas en múltiples proyectos.
+- Ejecución paralela y gestión de procesos Node.js.
+- Panel web con logs independientes y controles por repositorio.
+- Configuración flexible y soporte para repositorios privados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Bash` / `Git` / `Node.js` / `HTML` / `CSS` / `JavaScript`
+
+**02 / ARAPLA**
+
+[arapla.com](https://arapla.com)
+
+Proyecto web orientado a soluciones digitales.
+
+**03 / Philosophie**
+
+[philosophie.vercel.app](https://philosophie.vercel.app)
+
+Proyecto de desarrollo web frontend.
+
+---
+
+### ◌ Currently exploring
+
+- AWS Certified Developer – Associate (DVA-C02).
+- Arquitectura frontend y patrones de diseño.
+- Testing, seguridad y automatización.
+- Integración de servicios de inteligencia artificial.
+
+### ▧ Background
+
+- Microsoft Certified: Azure AI Fundamentals.
+- Diplomado en Desarrollo de Aplicaciones Móviles · 2023.
+- Desarrollo Web · Platzi · 2022.
+
+---
+
+### ↗ Connect
+
+[GitHub](https://github.com/noxopio) · [Email](mailto:frans.aguire88@gmail.com)
+
+---
+
+<sub>Build · Automate · Improve</sub>
